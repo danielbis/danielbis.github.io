@@ -18,7 +18,8 @@ nav a[aria-current]:after{content:'';background:var(--blue);height:2px;position:
 .resume:hover{border-color:var(--blue);background:#f4f8ff}
 .arrow,.up{width:1em;height:1em}
 .hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:58px 0 60px}
-.scene{display:block;width:104%;height:auto;margin-left:-1%}
+.portraitArea{width:100%;position:relative;display:grid;place-items:center;aspect-ratio:1.443}
+.portraitArea .etch{display:block;grid-area:1/1;width:69%;height:auto}
 .location{gap:6px;color:var(--secondary);font-size:15px}
 .location svg{color:var(--blue)}
 h1,h2,h3,p{margin:0}
@@ -52,14 +53,15 @@ article strong{color:var(--ink)}
 .more p{margin-top:16px;max-width:510px}
 footer{border-top:1px solid var(--line);padding:30px 0}
 @media(max-width:1060px){
-.wrap{width:90%}.social{gap:14px;font-size:14px}.scene{width:100%}.hero{grid-template-columns:53% 47%}.intro p{font-size:17px}
+.wrap{width:90%}.social{gap:14px;font-size:14px}.hero{grid-template-columns:53% 47%}.intro p{font-size:17px}
 }
 @media(max-width:850px){
-.hero{grid-template-columns:1fr;gap:32px;padding:42px 0 28px}.scene{max-width:540px;margin:auto;width:92%}.intro p{max-width:550px;margin:17px 0 21px}.wrap{max-width:630px}
+.hero{grid-template-columns:1fr;gap:32px;padding:42px 0 28px}.portraitArea{max-width:540px;margin:auto;width:92%}.intro p{max-width:550px;margin:17px 0 21px}.wrap{max-width:630px}
 header .wrap,nav{gap:20px}h2{font-size:34px}article{grid-template-columns:140px auto;gap:24px}.job{grid-template-columns:170px auto}
 .social{gap:20px}.heading a{font-size:14px}
 }
 @media(max-width:650px){
+.portraitArea .etch{width:76%}
 header .wrap{height:65px;gap:14px}.brand{font-size:26px}nav,.resume{font-size:13px}nav{gap:15px}nav a:first-child{display:none}.resume{padding:5px 8px;gap:3px}
 .wrap{width:90%}h1{font-size:clamp(60px,16vw,76px)}.location{font-size:14px}.role{font-size:17px;line-height:1.4}.intro p{font-size:16px}.social{gap:14px;font-size:13px}.social svg{width:16px;height:16px}.social a{gap:5px}
 .hero{padding-top:34px;gap:24px}.heading{align-items:start;flex-direction:column;gap:12px;margin-bottom:0}section+section{padding:30px 0 10px}

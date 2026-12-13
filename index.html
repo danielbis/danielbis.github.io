@@ -21,7 +21,8 @@ nav a[aria-current]:after{content:'';background:var(--blue);height:2px;position:
 .resume:hover{border-color:var(--blue);background:#f4f8ff}
 .arrow,.up{width:1em;height:1em}
 .hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:58px 0 60px}
-.scene{display:block;width:104%;height:auto;margin-left:-1%}
+.portraitArea{width:100%;position:relative;display:grid;place-items:center;aspect-ratio:1.443}
+.portraitArea .etch{display:block;grid-area:1/1;width:69%;height:auto}
 .location{gap:6px;color:var(--secondary);font-size:15px}
 .location svg{color:var(--blue)}
 h1,h2,h3,p{margin:0}
@@ -55,14 +56,15 @@ article strong{color:var(--ink)}
 .more p{margin-top:16px;max-width:510px}
 footer{border-top:1px solid var(--line);padding:30px 0}
 @media(max-width:1060px){
-.wrap{width:90%}.social{gap:14px;font-size:14px}.scene{width:100%}.hero{grid-template-columns:53% 47%}.intro p{font-size:17px}
+.wrap{width:90%}.social{gap:14px;font-size:14px}.hero{grid-template-columns:53% 47%}.intro p{font-size:17px}
 }
 @media(max-width:850px){
-.hero{grid-template-columns:1fr;gap:32px;padding:42px 0 28px}.scene{max-width:540px;margin:auto;width:92%}.intro p{max-width:550px;margin:17px 0 21px}.wrap{max-width:630px}
+.hero{grid-template-columns:1fr;gap:32px;padding:42px 0 28px}.portraitArea{max-width:540px;margin:auto;width:92%}.intro p{max-width:550px;margin:17px 0 21px}.wrap{max-width:630px}
 header .wrap,nav{gap:20px}h2{font-size:34px}article{grid-template-columns:140px auto;gap:24px}.job{grid-template-columns:170px auto}
 .social{gap:20px}.heading a{font-size:14px}
 }
 @media(max-width:650px){
+.portraitArea .etch{width:76%}
 header .wrap{height:65px;gap:14px}.brand{font-size:26px}nav,.resume{font-size:13px}nav{gap:15px}nav a:first-child{display:none}.resume{padding:5px 8px;gap:3px}
 .wrap{width:90%}h1{font-size:clamp(60px,16vw,76px)}.location{font-size:14px}.role{font-size:17px;line-height:1.4}.intro p{font-size:16px}.social{gap:14px;font-size:13px}.social svg{width:16px;height:16px}.social a{gap:5px}
 .hero{padding-top:34px;gap:24px}.heading{align-items:start;flex-direction:column;gap:12px;margin-bottom:0}section+section{padding:30px 0 10px}
@@ -87,7 +89,7 @@ footer{font-size:13px}
 <p>I train language models for Alexa+. My work focuses on LLM post-training, reinforcement learning for AI agents, and evaluating how well they handle complex tasks.</p>
 <div class="social"><a class="" href="mailto:danbisoffice@gmail.com"><svg aria-hidden="true" class="email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a><a class="" href="https://scholar.google.com/citations?user=ArMgXHYAAAAJ&amp;hl=en"><svg aria-hidden="true" class="scholar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M0 9 12 0l12 9-4.8 4.8a7.9 7.9 0 0 0-14.4 0Z"/><circle cx="12" cy="16.8" r="6.5" fill="currentColor" stroke="none"/></svg>Google Scholar</a><a class="" href="https://github.com/danielbis"><svg aria-hidden="true" class="github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.2c-3.24.71-3.92-1.36-3.92-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.1-.75.4-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.4 11.4 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.21c0 .31.22.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>GitHub</a><a class="" href="https://www.linkedin.com/in/daniel-bis-cs"><svg aria-hidden="true" class="linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M4 9h3.4v11H4zM3.7 5.5a2 2 0 1 0 4 0 2 2 0 1 0-4 0M10 9v11h3.4v-5.5c0-3.5 3.8-3.6 3.8 0V20h3.4v-6.3c0-5.8-5.3-5.8-7.3-3.3V9Z"/></svg>LinkedIn</a></div>
 </div>
-<img class="scene" src="assets/seattle.webp" alt="Blue ink illustration of Seattle, Mount Rainier and a sailboat on Puget Sound" width="1536" height="1024">
+<div class="portraitArea"><img class="etch" src="assets/daniel-bis.webp" alt="Blue ink portrait of Daniel Biś" width="1254" height="1254"></div>
 </section>
 <section id="publications">
 <div class="heading"><h2>Selected publications</h2><a class="" href="https://scholar.google.com/citations?user=ArMgXHYAAAAJ&amp;hl=en">View all on Google Scholar<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
