@@ -17,7 +17,7 @@
     <item>
       <title>Too Much in Common: Shifting of Embeddings in Transformer Language Models and its Implications</title>
       <link>https://www.danielbis.com/publication/tmic/</link>
-      <pubDate>Sun, 23 May 2021 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 06 Jun 2021 00:00:00 +0000</pubDate>
       <guid>https://www.danielbis.com/publication/tmic/</guid>
       <description></description>
     </item>
@@ -25,7 +25,7 @@
     <item>
       <title>Effects of Architecture and Training on Embedding Geometry and Feature Discriminability in BERT</title>
       <link>https://www.danielbis.com/publication/conference-paper/</link>
-      <pubDate>Tue, 14 Jul 2020 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 19 Jul 2020 00:00:00 +0000</pubDate>
       <guid>https://www.danielbis.com/publication/conference-paper/</guid>
       <description></description>
     </item>
@@ -33,10 +33,24 @@
     <item>
       <title>Biomedical word sense disambiguation with bidirectional long short-term memory and attention-based neural networks</title>
       <link>https://www.danielbis.com/publication/wsd_journal/</link>
-      <pubDate>Sun, 01 Dec 2019 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 02 Dec 2019 00:00:00 +0000</pubDate>
       <guid>https://www.danielbis.com/publication/wsd_journal/</guid>
       <description></description>
     </item>
+    
+    <item>
+      <title>Enhancing Prediction Models for One-Year Mortality in Patients with Acute Myocardial Infarction and Post Myocardial Infarction Syndrome</title>
+      <link>https://www.danielbis.com/publication/heart/</link>
+      <pubDate>Thu, 01 Aug 2019 00:00:00 +0000</pubDate>
+      <guid>https://www.danielbis.com/publication/heart/</guid>
+      <description></description>
+    </item>
+    
+    
+    
+    
+    
+    
     
     <item>
       <title>An Analysis on the Learning Rules of the Skip-Gram Model</title>
@@ -45,12 +59,6 @@
       <guid>https://www.danielbis.com/publication/bert_geo/</guid>
       <description></description>
     </item>
-    
-    
-    
-    
-    
-    
     
     <item>
       <title>Layered Multistep Bidirectional Long Short-Term Memory Networks for Biomedical Word Sense Disambiguation</title>
@@ -68,21 +76,13 @@
       <description></description>
     </item>
     
+    
+    
     <item>
       <title>Storm-Risk</title>
       <link>https://www.danielbis.com/project/external-project/</link>
       <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
       <guid>https://www.danielbis.com/project/external-project/</guid>
-      <description></description>
-    </item>
-    
-    
-    
-    <item>
-      <title>Enhancing Prediction Models for One-Year Mortality in Patients with Acute Myocardial Infarction and Post Myocardial Infarction Syndrome</title>
-      <link>https://www.danielbis.com/publication/heart/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.danielbis.com/publication/heart/</guid>
       <description></description>
     </item>
     
