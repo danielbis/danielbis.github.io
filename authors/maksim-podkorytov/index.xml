@@ -2,29 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Maksim Podkorytov | Daniel Bis</title>
-    <link>/authors/maksim-podkorytov/</link>
-      <atom:link href="/authors/maksim-podkorytov/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://www.danielbis.com/authors/maksim-podkorytov/</link>
+      <atom:link href="https://www.danielbis.com/authors/maksim-podkorytov/index.xml" rel="self" type="application/rss+xml" />
     <description>Maksim Podkorytov</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sun, 23 May 2021 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
-      <title>Maksim Podkorytov</title>
-      <link>/authors/maksim-podkorytov/</link>
-    </image>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sun, 06 Jun 2021 00:00:00 +0000</lastBuildDate>
+    
     
     <item>
       <title>Too Much in Common: Shifting of Embeddings in Transformer Language Models and its Implications</title>
-      <link>/publication/tmic/</link>
-      <pubDate>Sun, 23 May 2021 00:00:00 +0000</pubDate>
-      <guid>/publication/tmic/</guid>
+      <link>https://www.danielbis.com/publication/tmic/</link>
+      <pubDate>Sun, 06 Jun 2021 00:00:00 +0000</pubDate>
+      <guid>https://www.danielbis.com/publication/tmic/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Effects of Architecture and Training on Embedding Geometry and Feature Discriminability in BERT</title>
-      <link>/publication/conference-paper/</link>
-      <pubDate>Tue, 14 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>/publication/conference-paper/</guid>
+      <link>https://www.danielbis.com/publication/conference-paper/</link>
+      <pubDate>Sun, 19 Jul 2020 00:00:00 +0000</pubDate>
+      <guid>https://www.danielbis.com/publication/conference-paper/</guid>
       <description></description>
     </item>
     

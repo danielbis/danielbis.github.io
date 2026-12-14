@@ -6,11 +6,11 @@ authors:
 - Jinglun Cai
 - Kobra Amirizirtol
 - Xiuwen Liu
-date: "2020-07-14T00:00:00Z"
-doi: ""
+date: "2020-07-19T00:00:00Z"
+doi: "10.1109/IJCNN48605.2020.9206645"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
+publishDate: "2020-07-19T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -19,8 +19,8 @@ publishDate: "2017-01-01T00:00:00Z"
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: In *Source Themes Conference*
-publication_short: In *STC*
+publication: In *2020 International Joint Conference on Neural Networks (IJCNN)*
+publication_short: In *IJCNN*
 
 abstract: Natural language processing has improved substantially in the last few years due to the increased computationalpower and availability of text data. Bidirectional Encoder Representations from Transformers (BERT) have further improved theperformance by using an auto-encoding model that incorporateslarger bidirectional contexts. However, the underlying mechanisms of BERT for its effectiveness are not well understood. In this paper we investigate how the BERT architecture and its pre-training protocol affect the geometry of its embeddings and the effectiveness of its features for classification tasks. As an auto-encoding model, during pre-training, it produces representationsthat are context  dependent and at the same time must beable to “reconstruct” the original input sentences. The complex interactions of the two via transformers lead to interesting geometric properties of the embeddings and subsequently affectthe inherent discriminability of the resulting representations. Our experimental results illustrate that the BERT models do not produce “effective” contextualized representations for words and their improved performance may mainly be due to fine-tuningor classifiers that model the dependencies explicitly by encoding syntactic patterns in the training data.
 
@@ -28,11 +28,11 @@ abstract: Natural language processing has improved substantially in the last few
 summary: In this paper we investigate how the BERT architecture and its pre-training protocol affect the geometry of its embeddings and the effectiveness of its features for classification tasks. As an auto-encoding model, during pre-training, it produces representationsthat are context  dependent and at the same time must beable to “reconstruct” the original input sentences. The complex interactions of the two via transformers lead to interesting geometric properties of the embeddings and subsequently affectthe inherent discriminability of the resulting representations. Our experimental results illustrate that the BERT models do not produce “effective” contextualized representations for words.
 
 tags:
-- Source Themes
+- IJCNN
 featured: true
 
 links:
-url_pdf: https://wcci2020.org/ijcnn-2020-program/
+url_pdf: ""
 
 
 
